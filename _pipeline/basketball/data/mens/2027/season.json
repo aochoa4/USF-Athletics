@@ -2,7 +2,7 @@
  "league": "mens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-11-24 23:36",
+ "fetched": "2026-11-29 21:54",
  "games": [
   {
    "event_id": "401921060",
@@ -234,20 +234,42 @@
     "name_checks": 14,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401921065",
    "date": "2026-11-28",
-   "tip_utc": "2026-11-29T00:00Z",
    "opponent": "Bethune-Cookman Wildcats",
    "opponent_short": "Bethune",
-   "opponent_id": "2065",
    "site": "H",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 75,
+   "opp_score": 74,
+   "result": "W",
+   "check": {
+    "box_assists": 17,
+    "pbp_assists": 17,
+    "matches_box": true,
+    "box_fgm": 30,
+    "pbp_made_fg": 30,
+    "pbp_unassisted": 13,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     1200,
+     1200
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.62,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 17,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401921066",
    "date": "2026-12-02",
@@ -266,6 +288,17 @@
    "opponent": "South Dakota Coyotes",
    "opponent_short": "South Dakota",
    "opponent_id": "233",
+   "site": "H",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401929457",
+   "date": "2026-12-08",
+   "tip_utc": "2026-12-09T03:00Z",
+   "opponent": "Grace (CA) Talons",
+   "opponent_short": "Grace (CA)",
+   "opponent_id": "134743",
    "site": "H",
    "conference_game": false,
    "season_type": 2

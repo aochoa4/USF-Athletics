@@ -1,0 +1,656 @@
+{
+ "event_id": "401921065",
+ "date": "2026-11-28",
+ "tip_utc": "2026-11-29T00:00Z",
+ "opponent": "Bethune-Cookman Wildcats",
+ "opponent_short": "Bethune",
+ "opponent_id": "2065",
+ "site": "H",
+ "conference_game": false,
+ "season_type": 2,
+ "usf_score": 75,
+ "opp_score": 74,
+ "result": "W",
+ "check": {
+  "box_assists": 17,
+  "pbp_assists": 17,
+  "matches_box": true,
+  "box_fgm": 30,
+  "pbp_made_fg": 30,
+  "pbp_unassisted": 13,
+  "unassisted_matched_by_name": 0,
+  "unassisted_without_scorer": 0,
+  "court_periods": [
+   1200,
+   1200
+  ],
+  "court_sub_anomalies": 0,
+  "court_not_five_seconds": 0,
+  "court_minutes_max_dev": 0.62,
+  "court_players_off_over_1min": 0,
+  "assist_text_without_ids": 0,
+  "name_checks": 17,
+  "name_mismatches": []
+ },
+ "roster": {
+  "5458442": {
+   "name": "Gustav Knudsen",
+   "short": "G. Knudsen",
+   "jersey": "8",
+   "position": "F",
+   "starter": true,
+   "minutes": "39",
+   "points": "19",
+   "assists": "2",
+   "dnp": false
+  },
+  "5240587": {
+   "name": "Ismaila Diagne",
+   "short": "I. Diagne",
+   "jersey": "44",
+   "position": "C",
+   "starter": true,
+   "minutes": "15",
+   "points": "7",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458448": {
+   "name": "Andrew Hilman",
+   "short": "A. Hilman",
+   "jersey": "99",
+   "position": "G",
+   "starter": true,
+   "minutes": "36",
+   "points": "21",
+   "assists": "2",
+   "dnp": false
+  },
+  "5458444": {
+   "name": "Dylan Bordon",
+   "short": "D. Bordon",
+   "jersey": "16",
+   "position": "G",
+   "starter": true,
+   "minutes": "32",
+   "points": "0",
+   "assists": "6",
+   "dnp": false
+  },
+  "5458441": {
+   "name": "Yoav Vitlem",
+   "short": "Y. Vitlem",
+   "jersey": "7",
+   "position": "G",
+   "starter": true,
+   "minutes": "29",
+   "points": "11",
+   "assists": "6",
+   "dnp": false
+  },
+  "5458445": {
+   "name": "Jaroslavs Pihtovs",
+   "short": "J. Pihtovs",
+   "jersey": "21",
+   "position": "F",
+   "starter": false,
+   "minutes": "13",
+   "points": "8",
+   "assists": "0",
+   "dnp": false
+  },
+  "4875213": {
+   "name": "Ndewedo Newbury",
+   "short": "N. Newbury",
+   "jersey": "27",
+   "position": "F",
+   "starter": false,
+   "minutes": "13",
+   "points": "5",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458446": {
+   "name": "Jaylen Hunter-Coleman",
+   "short": "J. Hunter-Coleman",
+   "jersey": "23",
+   "position": "G",
+   "starter": false,
+   "minutes": "8",
+   "points": "2",
+   "assists": "0",
+   "dnp": false
+  },
+  "5107971": {
+   "name": "Aidan Braccia",
+   "short": "A. Braccia",
+   "jersey": "2",
+   "position": "G",
+   "starter": false,
+   "minutes": "15",
+   "points": "2",
+   "assists": "1",
+   "dnp": false
+  },
+  "5458447": {
+   "name": "Ziga Daneu",
+   "short": "Z. Daneu",
+   "jersey": "41",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5458443": {
+   "name": "Dashel Wiley",
+   "short": "D. Wiley",
+   "jersey": "13",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5177054": {
+   "name": "Ben Oosterbaan",
+   "short": "B. Oosterbaan",
+   "jersey": "12",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5144575": {
+   "name": "Adam Tyson",
+   "short": "A. Tyson",
+   "jersey": "0",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5458440": {
+   "name": "Mason Magee",
+   "short": "M. Magee",
+   "jersey": "3",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5458439": {
+   "name": "Wisdom Fode",
+   "short": "W. Fode",
+   "jersey": "1",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5311501": {
+   "name": "Abdul Bashir",
+   "short": "A. Bashir",
+   "jersey": "5",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  }
+ },
+ "assists": [
+  {
+   "seq": 122207559,
+   "period": 1,
+   "clock": "16:11",
+   "passer": "5458441",
+   "scorer": "5458442",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Gustav Knudsen makes layup (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122208566,
+   "period": 1,
+   "clock": "13:22",
+   "passer": "5458448",
+   "scorer": "5458442",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Gustav Knudsen makes 25-foot three point jumper (Andrew Hilman assists)"
+  },
+  {
+   "seq": 122209767,
+   "period": 1,
+   "clock": "9:29",
+   "passer": "5458441",
+   "scorer": "5107971",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Aidan Braccia makes layup (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122209943,
+   "period": 1,
+   "clock": "8:33",
+   "passer": "5458441",
+   "scorer": "5458442",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Gustav Knudsen makes 24-foot three point jumper (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122210001,
+   "period": 1,
+   "clock": "8:06",
+   "passer": "5107971",
+   "scorer": "5458442",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Gustav Knudsen makes 24-foot three point jumper (Aidan Braccia assists)"
+  },
+  {
+   "seq": 122210510,
+   "period": 1,
+   "clock": "6:04",
+   "passer": "5458442",
+   "scorer": "4875213",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Ndewedo Newbury makes 24-foot three point jumper (Gustav Knudsen assists)"
+  },
+  {
+   "seq": 122211526,
+   "period": 1,
+   "clock": "3:31",
+   "passer": "5458442",
+   "scorer": "5458446",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Jaylen Hunter-Coleman makes layup (Gustav Knudsen assists)"
+  },
+  {
+   "seq": 122212720,
+   "period": 1,
+   "clock": "0:30",
+   "passer": "5458444",
+   "scorer": "5240587",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ismaila Diagne makes driving layup (Dylan Bordon assists)"
+  },
+  {
+   "seq": 122214522,
+   "period": 2,
+   "clock": "19:28",
+   "passer": "5458444",
+   "scorer": "5458448",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Andrew Hilman makes 23-foot three point jumper (Dylan Bordon assists)"
+  },
+  {
+   "seq": 122214647,
+   "period": 2,
+   "clock": "18:32",
+   "passer": "5458441",
+   "scorer": "5458442",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Gustav Knudsen makes layup (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122214799,
+   "period": 2,
+   "clock": "18:01",
+   "passer": "5458444",
+   "scorer": "5240587",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Ismaila Diagne makes 6-foot hook shot (Dylan Bordon assists)"
+  },
+  {
+   "seq": 122215700,
+   "period": 2,
+   "clock": "15:03",
+   "passer": "5458448",
+   "scorer": "5458445",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Jaroslavs Pihtovs makes layup (Andrew Hilman assists)"
+  },
+  {
+   "seq": 122215879,
+   "period": 2,
+   "clock": "13:51",
+   "passer": "5458441",
+   "scorer": "5458445",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Jaroslavs Pihtovs makes layup (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122216185,
+   "period": 2,
+   "clock": "12:00",
+   "passer": "5458444",
+   "scorer": "5458448",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Andrew Hilman makes 23-foot three point jumper (Dylan Bordon assists)"
+  },
+  {
+   "seq": 122218521,
+   "period": 2,
+   "clock": "4:59",
+   "passer": "5458444",
+   "scorer": "5458445",
+   "points": 2,
+   "shot": "DunkShot",
+   "text": "Jaroslavs Pihtovs makes 2-foot dunk (Dylan Bordon assists)"
+  },
+  {
+   "seq": 122218555,
+   "period": 2,
+   "clock": "4:30",
+   "passer": "5458444",
+   "scorer": "5458448",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Andrew Hilman makes 24-foot three point jumper (Dylan Bordon assists)"
+  },
+  {
+   "seq": 122218756,
+   "period": 2,
+   "clock": "3:02",
+   "passer": "5458441",
+   "scorer": "5458445",
+   "points": 2,
+   "shot": "DunkShot",
+   "text": "Jaroslavs Pihtovs makes 4-foot dunk (Yoav Vitlem assists)"
+  }
+ ],
+ "unassisted": [
+  {
+   "seq": 122206728,
+   "period": 1,
+   "clock": "19:02",
+   "scorer": "5240587",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ismaila Diagne makes layup"
+  },
+  {
+   "seq": 122207064,
+   "period": 1,
+   "clock": "17:55",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Andrew Hilman makes 13-foot jumper"
+  },
+  {
+   "seq": 122207198,
+   "period": 1,
+   "clock": "17:22",
+   "scorer": "5458441",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Yoav Vitlem makes 20-foot step back jumpshot"
+  },
+  {
+   "seq": 122208112,
+   "period": 1,
+   "clock": "14:33",
+   "scorer": "5458441",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Yoav Vitlem makes 5-foot step back jumpshot"
+  },
+  {
+   "seq": 122208811,
+   "period": 1,
+   "clock": "12:19",
+   "scorer": "4875213",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Ndewedo Newbury makes 5-foot hook shot"
+  },
+  {
+   "seq": 122209323,
+   "period": 1,
+   "clock": "10:47",
+   "scorer": "5458441",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Yoav Vitlem makes driving layup"
+  },
+  {
+   "seq": 122210627,
+   "period": 1,
+   "clock": "5:31",
+   "scorer": "5458442",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Gustav Knudsen makes driving layup"
+  },
+  {
+   "seq": 122215041,
+   "period": 2,
+   "clock": "16:44",
+   "scorer": "5458441",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Yoav Vitlem makes 15-foot step back jumpshot"
+  },
+  {
+   "seq": 122215188,
+   "period": 2,
+   "clock": "15:39",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes driving layup"
+  },
+  {
+   "seq": 122217500,
+   "period": 2,
+   "clock": "8:35",
+   "scorer": "5458441",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Yoav Vitlem makes driving layup"
+  },
+  {
+   "seq": 122218379,
+   "period": 2,
+   "clock": "6:45",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "DunkShot",
+   "text": "Andrew Hilman makes 2-foot dunk"
+  },
+  {
+   "seq": 122218487,
+   "period": 2,
+   "clock": "5:52",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes layup"
+  },
+  {
+   "seq": 122218709,
+   "period": 2,
+   "clock": "3:50",
+   "scorer": "5458442",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Gustav Knudsen makes driving layup"
+  }
+ ],
+ "court": {
+  "5458444": [
+   [
+    0.0,
+    447.0
+   ],
+   [
+    531.0,
+    927.0
+   ],
+   [
+    1016.0,
+    1750.0
+   ],
+   [
+    1800.0,
+    1854.0
+   ],
+   [
+    1970.0,
+    2133.0
+   ],
+   [
+    2255.0,
+    2400.0
+   ]
+  ],
+  "5240587": [
+   [
+    0.0,
+    193.0
+   ],
+   [
+    495.0,
+    672.0
+   ],
+   [
+    1110.0,
+    1487.0
+   ],
+   [
+    1854.0,
+    1970.0
+   ]
+  ],
+  "5458441": [
+   [
+    0.0,
+    344.0
+   ],
+   [
+    447.0,
+    757.0
+   ],
+   [
+    869.0,
+    1040.0
+   ],
+   [
+    1200.0,
+    1626.0
+   ],
+   [
+    1750.0,
+    1970.0
+   ],
+   [
+    2133.0,
+    2400.0
+   ]
+  ],
+  "5458448": [
+   [
+    0.0,
+    531.0
+   ],
+   [
+    757.0,
+    2400.0
+   ]
+  ],
+  "5458442": [
+   [
+    0.0,
+    495.0
+   ],
+   [
+    553.0,
+    2400.0
+   ]
+  ],
+  "4875213": [
+   [
+    193.0,
+    553.0
+   ],
+   [
+    672.0,
+    1110.0
+   ]
+  ],
+  "5458446": [
+   [
+    344.0,
+    531.0
+   ],
+   [
+    927.0,
+    1016.0
+   ],
+   [
+    1170.0,
+    1200.0
+   ],
+   [
+    1626.0,
+    1800.0
+   ]
+  ],
+  "5107971": [
+   [
+    531.0,
+    869.0
+   ],
+   [
+    1040.0,
+    1170.0
+   ],
+   [
+    1854.0,
+    2255.0
+   ],
+   [
+    2394.0,
+    2395.0
+   ]
+  ],
+  "5458445": [
+   [
+    1487.0,
+    1854.0
+   ],
+   [
+    1970.0,
+    2394.0
+   ],
+   [
+    2395.0,
+    2400.0
+   ]
+  ]
+ }
+}
