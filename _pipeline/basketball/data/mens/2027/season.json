@@ -2,7 +2,7 @@
  "league": "mens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-11-29 21:54",
+ "fetched": "2026-12-03 16:48",
  "games": [
   {
    "event_id": "401921060",
@@ -267,20 +267,42 @@
     "name_checks": 17,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401921066",
    "date": "2026-12-02",
-   "tip_utc": "2026-12-03T03:00Z",
    "opponent": "UNLV Rebels",
    "opponent_short": "UNLV",
-   "opponent_id": "2439",
    "site": "H",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 58,
+   "opp_score": 75,
+   "result": "L",
+   "check": {
+    "box_assists": 8,
+    "pbp_assists": 8,
+    "matches_box": true,
+    "box_fgm": 19,
+    "pbp_made_fg": 19,
+    "pbp_unassisted": 11,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     1200,
+     1200
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.55,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 8,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401921067",
    "date": "2026-12-05",
@@ -300,6 +322,17 @@
    "opponent_short": "Grace (CA)",
    "opponent_id": "134743",
    "site": "H",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401921068",
+   "date": "2026-12-12",
+   "tip_utc": "2026-12-12T21:30Z",
+   "opponent": "Fresno State Bulldogs",
+   "opponent_short": "Fresno St",
+   "opponent_id": "278",
+   "site": "A",
    "conference_game": false,
    "season_type": 2
   }
