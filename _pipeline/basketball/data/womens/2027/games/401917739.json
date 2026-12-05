@@ -1,0 +1,705 @@
+{
+ "event_id": "401917739",
+ "date": "2026-12-04",
+ "tip_utc": "2026-12-05T02:00Z",
+ "opponent": "Boise State Broncos",
+ "opponent_short": "Boise St",
+ "opponent_id": "68",
+ "site": "H",
+ "conference_game": false,
+ "season_type": 2,
+ "usf_score": 86,
+ "opp_score": 81,
+ "result": "W",
+ "check": {
+  "box_assists": 20,
+  "pbp_assists": 20,
+  "matches_box": true,
+  "box_fgm": 31,
+  "pbp_made_fg": 31,
+  "pbp_unassisted": 11,
+  "unassisted_matched_by_name": 0,
+  "unassisted_without_scorer": 0,
+  "court_periods": [
+   600,
+   600,
+   600,
+   600
+  ],
+  "court_sub_anomalies": 0,
+  "court_not_five_seconds": 0,
+  "court_minutes_max_dev": 0.33,
+  "court_players_off_over_1min": 0,
+  "assist_text_without_ids": 0,
+  "name_checks": 20,
+  "name_mismatches": []
+ },
+ "roster": {
+  "5107990": {
+   "name": "Lucia Yenes",
+   "short": "L. Yenes",
+   "jersey": "24",
+   "position": "F",
+   "starter": true,
+   "minutes": "26",
+   "points": "14",
+   "assists": "1",
+   "dnp": false
+  },
+  "5462165": {
+   "name": "Maria Burliga",
+   "short": "M. Burliga",
+   "jersey": "33",
+   "position": "G",
+   "starter": true,
+   "minutes": "26",
+   "points": "5",
+   "assists": "2",
+   "dnp": false
+  },
+  "5314915": {
+   "name": "Aina Cargol",
+   "short": "A. Cargol",
+   "jersey": "9",
+   "position": "G",
+   "starter": true,
+   "minutes": "37",
+   "points": "17",
+   "assists": "7",
+   "dnp": false
+  },
+  "5241784": {
+   "name": "Candy Edokpaigbe",
+   "short": "C. Edokpaigbe",
+   "jersey": "23",
+   "position": "G",
+   "starter": true,
+   "minutes": "37",
+   "points": "27",
+   "assists": "4",
+   "dnp": false
+  },
+  "5174314": {
+   "name": "Paula Tirado",
+   "short": "P. Tirado",
+   "jersey": "22",
+   "position": "G",
+   "starter": true,
+   "minutes": "22",
+   "points": "4",
+   "assists": "3",
+   "dnp": false
+  },
+  "5314917": {
+   "name": "Natasa Tausova",
+   "short": "N. Taušova",
+   "jersey": "12",
+   "position": "F",
+   "starter": false,
+   "minutes": "22",
+   "points": "9",
+   "assists": "2",
+   "dnp": false
+  },
+  "5314913": {
+   "name": "Noelia Mourino",
+   "short": "N. Mouriño",
+   "jersey": "3",
+   "position": "F",
+   "starter": false,
+   "minutes": "12",
+   "points": "0",
+   "assists": "1",
+   "dnp": false
+  },
+  "5462163": {
+   "name": "Savi Mi",
+   "short": "S. Mi",
+   "jersey": "10",
+   "position": "G",
+   "starter": false,
+   "minutes": "11",
+   "points": "7",
+   "assists": "0",
+   "dnp": false
+  },
+  "5462162": {
+   "name": "Emilie Beggs",
+   "short": "E. Beggs",
+   "jersey": "8",
+   "position": "G",
+   "starter": false,
+   "minutes": "2",
+   "points": "3",
+   "assists": "0",
+   "dnp": false
+  },
+  "5312407": {
+   "name": "Jayda Queeley",
+   "short": "J. Queeley",
+   "jersey": "5",
+   "position": "G",
+   "starter": false,
+   "minutes": "3",
+   "points": "0",
+   "assists": "0",
+   "dnp": false
+  },
+  "5178181": {
+   "name": "Keiryn McGuff",
+   "short": "K. McGuff",
+   "jersey": "14",
+   "position": "G",
+   "starter": false,
+   "minutes": "2",
+   "points": "0",
+   "assists": "0",
+   "dnp": false
+  },
+  "5462161": {
+   "name": "Belize Ibanez Menguc",
+   "short": "B. Ibañez Mengüç",
+   "jersey": "6",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5462159": {
+   "name": "Ines Babaya",
+   "short": "I. Babaya",
+   "jersey": "0",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  }
+ },
+ "assists": [
+  {
+   "seq": 122508177,
+   "period": 1,
+   "clock": "9:32",
+   "passer": "5241784",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes layup (Candy Edokpaigbe assists)"
+  },
+  {
+   "seq": 122508254,
+   "period": 1,
+   "clock": "8:44",
+   "passer": "5174314",
+   "scorer": "5314915",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Aina Cargol makes layup (Paula Tirado assists)"
+  },
+  {
+   "seq": 122508478,
+   "period": 1,
+   "clock": "7:10",
+   "passer": "5174314",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes layup (Paula Tirado assists)"
+  },
+  {
+   "seq": 122508520,
+   "period": 1,
+   "clock": "6:50",
+   "passer": "5107990",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup (Lucia Yenes assists)"
+  },
+  {
+   "seq": 122508713,
+   "period": 1,
+   "clock": "5:10",
+   "passer": "5314915",
+   "scorer": "5462162",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Emilie Beggs makes 22-foot three point jumper (Aina Cargol assists)"
+  },
+  {
+   "seq": 122509156,
+   "period": 1,
+   "clock": "2:43",
+   "passer": "5314915",
+   "scorer": "5462163",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Savi Mi makes 24-foot three point jumper (Aina Cargol assists)"
+  },
+  {
+   "seq": 122509335,
+   "period": 1,
+   "clock": "1:42",
+   "passer": "5314917",
+   "scorer": "5462165",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Maria Burliga makes layup (Natasa Tausova assists)"
+  },
+  {
+   "seq": 122509380,
+   "period": 1,
+   "clock": "1:16",
+   "passer": "5241784",
+   "scorer": "5462163",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Savi Mi makes 25-foot three point jumper (Candy Edokpaigbe assists)"
+  },
+  {
+   "seq": 122509812,
+   "period": 2,
+   "clock": "7:56",
+   "passer": "5174314",
+   "scorer": "5314915",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Aina Cargol makes 28-foot three point jumper (Paula Tirado assists)"
+  },
+  {
+   "seq": 122509889,
+   "period": 2,
+   "clock": "6:32",
+   "passer": "5314913",
+   "scorer": "5314915",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Aina Cargol makes 25-foot three point jumper (Noelia Mourino assists)"
+  },
+  {
+   "seq": 122510210,
+   "period": 2,
+   "clock": "4:13",
+   "passer": "5314915",
+   "scorer": "5462165",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Maria Burliga makes layup (Aina Cargol assists)"
+  },
+  {
+   "seq": 122511167,
+   "period": 3,
+   "clock": "9:39",
+   "passer": "5462165",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Lucia Yenes makes 10-foot jumper (Maria Burliga assists)"
+  },
+  {
+   "seq": 122511181,
+   "period": 3,
+   "clock": "8:39",
+   "passer": "5314915",
+   "scorer": "5241784",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Candy Edokpaigbe makes 25-foot three point jumper (Aina Cargol assists)"
+  },
+  {
+   "seq": 122511377,
+   "period": 3,
+   "clock": "4:53",
+   "passer": "5314915",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup (Aina Cargol assists)"
+  },
+  {
+   "seq": 122511505,
+   "period": 3,
+   "clock": "2:38",
+   "passer": "5241784",
+   "scorer": "5314917",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Natasa Tausova makes 24-foot three point jumper (Candy Edokpaigbe assists)"
+  },
+  {
+   "seq": 122511573,
+   "period": 3,
+   "clock": "1:10",
+   "passer": "5241784",
+   "scorer": "5314917",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Natasa Tausova makes layup (Candy Edokpaigbe assists)"
+  },
+  {
+   "seq": 122511931,
+   "period": 4,
+   "clock": "4:52",
+   "passer": "5314915",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes layup (Aina Cargol assists)"
+  },
+  {
+   "seq": 122512028,
+   "period": 4,
+   "clock": "1:10",
+   "passer": "5314917",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes layup (Natasa Tausova assists)"
+  },
+  {
+   "seq": 122512044,
+   "period": 4,
+   "clock": "0:46",
+   "passer": "5462165",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup (Maria Burliga assists)"
+  },
+  {
+   "seq": 122512047,
+   "period": 4,
+   "clock": "0:33",
+   "passer": "5314915",
+   "scorer": "5314917",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Natasa Tausova makes layup (Aina Cargol assists)"
+  }
+ ],
+ "unassisted": [
+  {
+   "seq": 122508571,
+   "period": 1,
+   "clock": "6:23",
+   "scorer": "5174314",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Paula Tirado makes 9-foot jumper"
+  },
+  {
+   "seq": 122509081,
+   "period": 1,
+   "clock": "3:23",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes layup"
+  },
+  {
+   "seq": 122509480,
+   "period": 1,
+   "clock": "0:20",
+   "scorer": "5314915",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Aina Cargol makes driving layup"
+  },
+  {
+   "seq": 122509859,
+   "period": 2,
+   "clock": "7:20",
+   "scorer": "5314915",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Aina Cargol makes 9-foot jumper"
+  },
+  {
+   "seq": 122510434,
+   "period": 2,
+   "clock": "2:33",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup"
+  },
+  {
+   "seq": 122511173,
+   "period": 3,
+   "clock": "9:21",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup"
+  },
+  {
+   "seq": 122511193,
+   "period": 3,
+   "clock": "7:56",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Candy Edokpaigbe makes 1-foot jumper"
+  },
+  {
+   "seq": 122512689,
+   "period": 3,
+   "clock": "5:54",
+   "scorer": "5314917",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Natasa Tausova makes layup"
+  },
+  {
+   "seq": 122511334,
+   "period": 3,
+   "clock": "4:53",
+   "scorer": "5174314",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Paula Tirado makes 4-foot jumper"
+  },
+  {
+   "seq": 122511534,
+   "period": 3,
+   "clock": "2:02",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Candy Edokpaigbe makes 5-foot turnaround jump shot"
+  },
+  {
+   "seq": 122511938,
+   "period": 4,
+   "clock": "4:25",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup"
+  }
+ ],
+ "court": {
+  "5107990": [
+   [
+    0.0,
+    205.0
+   ],
+   [
+    328.0,
+    698.0
+   ],
+   [
+    893.0,
+    973.0
+   ],
+   [
+    1200.0,
+    1380.0
+   ],
+   [
+    1507.0,
+    1788.0
+   ],
+   [
+    1900.0,
+    2142.0
+   ],
+   [
+    2207.0,
+    2400.0
+   ]
+  ],
+  "5174314": [
+   [
+    0.0,
+    254.0
+   ],
+   [
+    328.0,
+    418.0
+   ],
+   [
+    698.0,
+    988.0
+   ],
+   [
+    1200.0,
+    1380.0
+   ],
+   [
+    1507.0,
+    1754.0
+   ],
+   [
+    1846.0,
+    2017.0
+   ],
+   [
+    2149.0,
+    2207.0
+   ],
+   [
+    2264.0,
+    2308.0
+   ]
+  ],
+  "5462165": [
+   [
+    0.0,
+    205.0
+   ],
+   [
+    418.0,
+    750.0
+   ],
+   [
+    906.0,
+    1380.0
+   ],
+   [
+    1602.0,
+    1620.0
+   ],
+   [
+    1754.0,
+    1900.0
+   ],
+   [
+    2017.0,
+    2400.0
+   ]
+  ],
+  "5314915": [
+   [
+    0.0,
+    478.0
+   ],
+   [
+    563.0,
+    1900.0
+   ],
+   [
+    1966.0,
+    2264.0
+   ],
+   [
+    2308.0,
+    2400.0
+   ]
+  ],
+  "5241784": [
+   [
+    0.0,
+    418.0
+   ],
+   [
+    478.0,
+    853.0
+   ],
+   [
+    988.0,
+    2400.0
+   ]
+  ],
+  "5314913": [
+   [
+    205.0,
+    328.0
+   ],
+   [
+    698.0,
+    893.0
+   ],
+   [
+    1084.0,
+    1200.0
+   ],
+   [
+    1380.0,
+    1507.0
+   ],
+   [
+    1788.0,
+    1900.0
+   ],
+   [
+    2142.0,
+    2207.0
+   ]
+  ],
+  "5314917": [
+   [
+    205.0,
+    563.0
+   ],
+   [
+    750.0,
+    906.0
+   ],
+   [
+    1380.0,
+    1602.0
+   ],
+   [
+    1620.0,
+    1754.0
+   ],
+   [
+    1900.0,
+    2149.0
+   ],
+   [
+    2207.0,
+    2400.0
+   ]
+  ],
+  "5462162": [
+   [
+    254.0,
+    328.0
+   ],
+   [
+    1900.0,
+    1966.0
+   ]
+  ],
+  "5462163": [
+   [
+    418.0,
+    698.0
+   ],
+   [
+    1032.0,
+    1187.0
+   ],
+   [
+    1380.0,
+    1507.0
+   ],
+   [
+    1754.0,
+    1846.0
+   ]
+  ],
+  "5312407": [
+   [
+    853.0,
+    1032.0
+   ],
+   [
+    1187.0,
+    1200.0
+   ]
+  ],
+  "5178181": [
+   [
+    973.0,
+    1084.0
+   ]
+  ]
+ }
+}

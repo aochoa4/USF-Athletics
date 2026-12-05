@@ -2,7 +2,7 @@
  "league": "womens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-12-01 04:54",
+ "fetched": "2026-12-05 21:58",
  "games": [
   {
    "event_id": "401917685",
@@ -284,20 +284,44 @@
     "name_checks": 22,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401917739",
    "date": "2026-12-04",
-   "tip_utc": "2026-12-05T02:00Z",
    "opponent": "Boise State Broncos",
    "opponent_short": "Boise St",
-   "opponent_id": "68",
    "site": "H",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 86,
+   "opp_score": 81,
+   "result": "W",
+   "check": {
+    "box_assists": 20,
+    "pbp_assists": 20,
+    "matches_box": true,
+    "box_fgm": 31,
+    "pbp_made_fg": 31,
+    "pbp_unassisted": 11,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     600,
+     600,
+     600,
+     600
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.33,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 20,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401917745",
    "date": "2026-12-08",
@@ -317,6 +341,17 @@
    "opponent_short": "Colorado",
    "opponent_id": "38",
    "site": "A",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401917760",
+   "date": "2026-12-18",
+   "tip_utc": "2026-12-19T05:30Z",
+   "opponent": "Ball State Cardinals",
+   "opponent_short": "Ball State",
+   "opponent_id": "2050",
+   "site": "N",
    "conference_game": false,
    "season_type": 2
   }
