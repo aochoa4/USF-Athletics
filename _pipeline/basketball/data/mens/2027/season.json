@@ -2,7 +2,7 @@
  "league": "mens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-12-03 16:48",
+ "fetched": "2026-12-06 22:01",
  "games": [
   {
    "event_id": "401921060",
@@ -300,20 +300,42 @@
     "name_checks": 8,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401921067",
    "date": "2026-12-05",
-   "tip_utc": "2026-12-06T00:00Z",
    "opponent": "South Dakota Coyotes",
    "opponent_short": "South Dakota",
-   "opponent_id": "233",
    "site": "H",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 79,
+   "opp_score": 58,
+   "result": "W",
+   "check": {
+    "box_assists": 11,
+    "pbp_assists": 10,
+    "matches_box": false,
+    "box_fgm": 26,
+    "pbp_made_fg": 26,
+    "pbp_unassisted": 16,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     1200,
+     1200
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.75,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 10,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401929457",
    "date": "2026-12-08",
@@ -332,6 +354,17 @@
    "opponent": "Fresno State Bulldogs",
    "opponent_short": "Fresno St",
    "opponent_id": "278",
+   "site": "A",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401921069",
+   "date": "2026-12-16",
+   "tip_utc": "2026-12-17T01:30Z",
+   "opponent": "Texas State Bobcats",
+   "opponent_short": "Texas St",
+   "opponent_id": "326",
    "site": "A",
    "conference_game": false,
    "season_type": 2
