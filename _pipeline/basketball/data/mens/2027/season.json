@@ -2,7 +2,7 @@
  "league": "mens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-12-06 22:01",
+ "fetched": "2026-12-10 05:12",
  "games": [
   {
    "event_id": "401921060",
@@ -333,20 +333,42 @@
     "name_checks": 10,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401929457",
    "date": "2026-12-08",
-   "tip_utc": "2026-12-09T03:00Z",
    "opponent": "Grace (CA) Talons",
    "opponent_short": "Grace (CA)",
-   "opponent_id": "134743",
    "site": "H",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 111,
+   "opp_score": 50,
+   "result": "W",
+   "check": {
+    "box_assists": 20,
+    "pbp_assists": 20,
+    "matches_box": true,
+    "box_fgm": 42,
+    "pbp_made_fg": 42,
+    "pbp_unassisted": 22,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     1200,
+     1200
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.45,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 20,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401921068",
    "date": "2026-12-12",
@@ -366,6 +388,17 @@
    "opponent_short": "Texas St",
    "opponent_id": "326",
    "site": "A",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401911215",
+   "date": "2026-12-19",
+   "tip_utc": "2026-12-19T23:00Z",
+   "opponent": "George Washington Revolutionaries",
+   "opponent_short": "G Washington",
+   "opponent_id": "45",
+   "site": "N",
    "conference_game": false,
    "season_type": 2
   }

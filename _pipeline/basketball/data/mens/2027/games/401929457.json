@@ -1,0 +1,787 @@
+{
+ "event_id": "401929457",
+ "date": "2026-12-08",
+ "tip_utc": "2026-12-09T03:00Z",
+ "opponent": "Grace (CA) Talons",
+ "opponent_short": "Grace (CA)",
+ "opponent_id": "134743",
+ "site": "H",
+ "conference_game": false,
+ "season_type": 2,
+ "usf_score": 111,
+ "opp_score": 50,
+ "result": "W",
+ "check": {
+  "box_assists": 20,
+  "pbp_assists": 20,
+  "matches_box": true,
+  "box_fgm": 42,
+  "pbp_made_fg": 42,
+  "pbp_unassisted": 22,
+  "unassisted_matched_by_name": 0,
+  "unassisted_without_scorer": 0,
+  "court_periods": [
+   1200,
+   1200
+  ],
+  "court_sub_anomalies": 0,
+  "court_not_five_seconds": 0,
+  "court_minutes_max_dev": 0.45,
+  "court_players_off_over_1min": 0,
+  "assist_text_without_ids": 0,
+  "name_checks": 20,
+  "name_mismatches": []
+ },
+ "roster": {
+  "4875213": {
+   "name": "Ndewedo Newbury",
+   "short": "N. Newbury",
+   "jersey": "27",
+   "position": "F",
+   "starter": true,
+   "minutes": "12",
+   "points": "4",
+   "assists": "2",
+   "dnp": false
+  },
+  "5240587": {
+   "name": "Ismaila Diagne",
+   "short": "I. Diagne",
+   "jersey": "44",
+   "position": "C",
+   "starter": true,
+   "minutes": "19",
+   "points": "9",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458448": {
+   "name": "Andrew Hilman",
+   "short": "A. Hilman",
+   "jersey": "99",
+   "position": "G",
+   "starter": true,
+   "minutes": "16",
+   "points": "12",
+   "assists": "4",
+   "dnp": false
+  },
+  "5458444": {
+   "name": "Dylan Bordon",
+   "short": "D. Bordon",
+   "jersey": "16",
+   "position": "G",
+   "starter": true,
+   "minutes": "16",
+   "points": "3",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458441": {
+   "name": "Yoav Vitlem",
+   "short": "Y. Vitlem",
+   "jersey": "7",
+   "position": "G",
+   "starter": true,
+   "minutes": "16",
+   "points": "5",
+   "assists": "5",
+   "dnp": false
+  },
+  "5458447": {
+   "name": "Ziga Daneu",
+   "short": "Z. Daneu",
+   "jersey": "41",
+   "position": "F",
+   "starter": false,
+   "minutes": "16",
+   "points": "8",
+   "assists": "1",
+   "dnp": false
+  },
+  "5458445": {
+   "name": "Jaroslavs Pihtovs",
+   "short": "J. Pihtovs",
+   "jersey": "21",
+   "position": "F",
+   "starter": false,
+   "minutes": "19",
+   "points": "10",
+   "assists": "1",
+   "dnp": false
+  },
+  "5458443": {
+   "name": "Dashel Wiley",
+   "short": "D. Wiley",
+   "jersey": "13",
+   "position": "F",
+   "starter": false,
+   "minutes": "6",
+   "points": "2",
+   "assists": "0",
+   "dnp": false
+  },
+  "5144575": {
+   "name": "Adam Tyson",
+   "short": "A. Tyson",
+   "jersey": "0",
+   "position": "F",
+   "starter": false,
+   "minutes": "14",
+   "points": "6",
+   "assists": "1",
+   "dnp": false
+  },
+  "5458446": {
+   "name": "Jaylen Hunter-Coleman",
+   "short": "J. Hunter-Coleman",
+   "jersey": "23",
+   "position": "G",
+   "starter": false,
+   "minutes": "14",
+   "points": "6",
+   "assists": "3",
+   "dnp": false
+  },
+  "5458439": {
+   "name": "Wisdom Fode",
+   "short": "W. Fode",
+   "jersey": "1",
+   "position": "G",
+   "starter": false,
+   "minutes": "8",
+   "points": "2",
+   "assists": "0",
+   "dnp": false
+  },
+  "5311501": {
+   "name": "Abdul Bashir",
+   "short": "A. Bashir",
+   "jersey": "5",
+   "position": "G",
+   "starter": false,
+   "minutes": "26",
+   "points": "27",
+   "assists": "1",
+   "dnp": false
+  },
+  "5107971": {
+   "name": "Aidan Braccia",
+   "short": "A. Braccia",
+   "jersey": "2",
+   "position": "G",
+   "starter": false,
+   "minutes": "18",
+   "points": "17",
+   "assists": "2",
+   "dnp": false
+  },
+  "5458442": {
+   "name": "Gustav Knudsen",
+   "short": "G. Knudsen",
+   "jersey": "8",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5177054": {
+   "name": "Ben Oosterbaan",
+   "short": "B. Oosterbaan",
+   "jersey": "12",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5458440": {
+   "name": "Mason Magee",
+   "short": "M. Magee",
+   "jersey": "3",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  }
+ },
+ "assists": [
+  {
+   "seq": 122744444,
+   "period": 1,
+   "clock": "19:33",
+   "passer": "5458441",
+   "scorer": "5458444",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Dylan Bordon makes 25-foot three point jumper (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122745654,
+   "period": 1,
+   "clock": "14:55",
+   "passer": "4875213",
+   "scorer": "5240587",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ismaila Diagne makes layup (Ndewedo Newbury assists)"
+  },
+  {
+   "seq": 122746092,
+   "period": 1,
+   "clock": "14:28",
+   "passer": "5458446",
+   "scorer": "5107971",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Aidan Braccia makes 25-foot three point jumper (Jaylen Hunter-Coleman assists)"
+  },
+  {
+   "seq": 122746961,
+   "period": 1,
+   "clock": "10:39",
+   "passer": "5458448",
+   "scorer": "5458441",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Yoav Vitlem makes 25-foot three point jumper (Andrew Hilman assists)"
+  },
+  {
+   "seq": 122747052,
+   "period": 1,
+   "clock": "10:10",
+   "passer": "5458448",
+   "scorer": "5311501",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Abdul Bashir makes 25-foot three point jumper (Andrew Hilman assists)"
+  },
+  {
+   "seq": 122747717,
+   "period": 1,
+   "clock": "6:57",
+   "passer": "5458448",
+   "scorer": "5311501",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Abdul Bashir makes 23-foot three point jumper (Andrew Hilman assists)"
+  },
+  {
+   "seq": 122748612,
+   "period": 1,
+   "clock": "3:08",
+   "passer": "5458441",
+   "scorer": "5107971",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Aidan Braccia makes 27-foot three point jumper (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122748773,
+   "period": 1,
+   "clock": "2:36",
+   "passer": "5458441",
+   "scorer": "5311501",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Abdul Bashir makes 26-foot three point jumper (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122748826,
+   "period": 1,
+   "clock": "2:24",
+   "passer": "5458441",
+   "scorer": "5311501",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Abdul Bashir makes 25-foot three point jumper (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122748846,
+   "period": 1,
+   "clock": "2:06",
+   "passer": "5107971",
+   "scorer": "5458447",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ziga Daneu makes layup (Aidan Braccia assists)"
+  },
+  {
+   "seq": 122749720,
+   "period": 2,
+   "clock": "19:45",
+   "passer": "5458448",
+   "scorer": "5240587",
+   "points": 2,
+   "shot": "DunkShot",
+   "text": "Ismaila Diagne makes 2-foot dunk (Andrew Hilman assists)"
+  },
+  {
+   "seq": 122749737,
+   "period": 2,
+   "clock": "18:12",
+   "passer": "4875213",
+   "scorer": "5240587",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ismaila Diagne makes layup (Ndewedo Newbury assists)"
+  },
+  {
+   "seq": 122749983,
+   "period": 2,
+   "clock": "17:34",
+   "passer": "5458441",
+   "scorer": "5311501",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Abdul Bashir makes 24-foot three point jumper (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 122750545,
+   "period": 2,
+   "clock": "12:17",
+   "passer": "5458446",
+   "scorer": "5144575",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Adam Tyson makes 24-foot three point jumper (Jaylen Hunter-Coleman assists)"
+  },
+  {
+   "seq": 122750555,
+   "period": 2,
+   "clock": "11:34",
+   "passer": "5144575",
+   "scorer": "5107971",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Aidan Braccia makes 26-foot three point jumper (Adam Tyson assists)"
+  },
+  {
+   "seq": 122750729,
+   "period": 2,
+   "clock": "10:41",
+   "passer": "5458447",
+   "scorer": "5107971",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Aidan Braccia makes 23-foot three point jumper (Ziga Daneu assists)"
+  },
+  {
+   "seq": 122750772,
+   "period": 2,
+   "clock": "10:13",
+   "passer": "5458446",
+   "scorer": "5311501",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Abdul Bashir makes 25-foot three point jumper (Jaylen Hunter-Coleman assists)"
+  },
+  {
+   "seq": 122750849,
+   "period": 2,
+   "clock": "7:58",
+   "passer": "5107971",
+   "scorer": "5458447",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ziga Daneu makes layup (Aidan Braccia assists)"
+  },
+  {
+   "seq": 122751223,
+   "period": 2,
+   "clock": "5:10",
+   "passer": "5311501",
+   "scorer": "5458445",
+   "points": 2,
+   "shot": "DunkShot",
+   "text": "Jaroslavs Pihtovs makes 3-foot dunk (Abdul Bashir assists)"
+  },
+  {
+   "seq": 122751278,
+   "period": 2,
+   "clock": "3:51",
+   "passer": "5458445",
+   "scorer": "5458443",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Dashel Wiley makes layup (Jaroslavs Pihtovs assists)"
+  }
+ ],
+ "unassisted": [
+  {
+   "seq": 122744505,
+   "period": 1,
+   "clock": "18:53",
+   "scorer": "4875213",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ndewedo Newbury makes layup"
+  },
+  {
+   "seq": 122745553,
+   "period": 1,
+   "clock": "14:55",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes layup"
+  },
+  {
+   "seq": 122745726,
+   "period": 1,
+   "clock": "14:55",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes layup"
+  },
+  {
+   "seq": 122746305,
+   "period": 1,
+   "clock": "12:58",
+   "scorer": "5458447",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ziga Daneu makes layup"
+  },
+  {
+   "seq": 122747174,
+   "period": 1,
+   "clock": "9:24",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes driving layup"
+  },
+  {
+   "seq": 122747270,
+   "period": 1,
+   "clock": "8:59",
+   "scorer": "5311501",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Abdul Bashir makes 26-foot three point jumper"
+  },
+  {
+   "seq": 122747635,
+   "period": 1,
+   "clock": "7:19",
+   "scorer": "5240587",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ismaila Diagne makes layup"
+  },
+  {
+   "seq": 122748271,
+   "period": 1,
+   "clock": "4:30",
+   "scorer": "5458445",
+   "points": 2,
+   "shot": "DunkShot",
+   "text": "Jaroslavs Pihtovs makes 1-foot dunk"
+  },
+  {
+   "seq": 122748893,
+   "period": 1,
+   "clock": "1:56",
+   "scorer": "5458441",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Yoav Vitlem makes 13-foot jumper"
+  },
+  {
+   "seq": 122748901,
+   "period": 1,
+   "clock": "1:39",
+   "scorer": "5107971",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Aidan Braccia makes layup"
+  },
+  {
+   "seq": 122750165,
+   "period": 2,
+   "clock": "15:45",
+   "scorer": "5458445",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Jaroslavs Pihtovs makes 6-foot hook shot"
+  },
+  {
+   "seq": 122750176,
+   "period": 2,
+   "clock": "15:03",
+   "scorer": "5458446",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Jaylen Hunter-Coleman makes driving layup"
+  },
+  {
+   "seq": 122750201,
+   "period": 2,
+   "clock": "14:37",
+   "scorer": "5458446",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Jaylen Hunter-Coleman makes layup"
+  },
+  {
+   "seq": 122750209,
+   "period": 2,
+   "clock": "14:16",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "DunkShot",
+   "text": "Andrew Hilman makes 2-foot dunk"
+  },
+  {
+   "seq": 122750247,
+   "period": 2,
+   "clock": "13:37",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes layup"
+  },
+  {
+   "seq": 122750600,
+   "period": 2,
+   "clock": "11:11",
+   "scorer": "5107971",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Aidan Braccia makes 26-foot three point jumper"
+  },
+  {
+   "seq": 122750847,
+   "period": 2,
+   "clock": "8:51",
+   "scorer": "5458446",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Jaylen Hunter-Coleman makes layup"
+  },
+  {
+   "seq": 122751040,
+   "period": 2,
+   "clock": "7:17",
+   "scorer": "5458445",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Jaroslavs Pihtovs makes layup"
+  },
+  {
+   "seq": 122751059,
+   "period": 2,
+   "clock": "6:13",
+   "scorer": "5458439",
+   "points": 2,
+   "shot": "DunkShot",
+   "text": "Wisdom Fode makes 2-foot dunk"
+  },
+  {
+   "seq": 122751396,
+   "period": 2,
+   "clock": "2:45",
+   "scorer": "5458447",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ziga Daneu makes layup"
+  },
+  {
+   "seq": 122751407,
+   "period": 2,
+   "clock": "1:51",
+   "scorer": "5311501",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Abdul Bashir makes 23-foot three point step back jumpshot"
+  },
+  {
+   "seq": 122751523,
+   "period": 2,
+   "clock": "0:50",
+   "scorer": "5144575",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Adam Tyson makes 23-foot three point jumper"
+  }
+ ],
+ "court": {
+  "4875213": [
+   [
+    0.0,
+    404.0
+   ],
+   [
+    701.0,
+    839.0
+   ],
+   [
+    1200.0,
+    1384.0
+   ]
+  ],
+  "5240587": [
+   [
+    0.0,
+    404.0
+   ],
+   [
+    701.0,
+    1072.0
+   ],
+   [
+    1200.0,
+    1586.0
+   ]
+  ],
+  "5458444": [
+   [
+    0.0,
+    505.0
+   ],
+   [
+    701.0,
+    1042.0
+   ],
+   [
+    1200.0,
+    1337.0
+   ]
+  ],
+  "5458441": [
+   [
+    0.0,
+    323.0
+   ],
+   [
+    505.0,
+    701.0
+   ],
+   [
+    976.0,
+    1435.0
+   ]
+  ],
+  "5458448": [
+   [
+    0.0,
+    323.0
+   ],
+   [
+    560.0,
+    816.0
+   ],
+   [
+    1200.0,
+    1328.0
+   ],
+   [
+    1337.0,
+    1586.0
+   ]
+  ],
+  "5107971": [
+   [
+    323.0,
+    560.0
+   ],
+   [
+    816.0,
+    1200.0
+   ],
+   [
+    1586.0,
+    2039.0
+   ]
+  ],
+  "5458446": [
+   [
+    323.0,
+    505.0
+   ],
+   [
+    816.0,
+    976.0
+   ],
+   [
+    1435.0,
+    1947.0
+   ]
+  ],
+  "5458445": [
+   [
+    404.0,
+    701.0
+   ],
+   [
+    839.0,
+    1200.0
+   ],
+   [
+    1384.0,
+    1586.0
+   ],
+   [
+    1947.0,
+    2202.0
+   ]
+  ],
+  "5458447": [
+   [
+    404.0,
+    701.0
+   ],
+   [
+    1072.0,
+    1200.0
+   ],
+   [
+    1586.0,
+    1947.0
+   ],
+   [
+    2202.0,
+    2400.0
+   ]
+  ],
+  "5311501": [
+   [
+    505.0,
+    816.0
+   ],
+   [
+    1042.0,
+    1200.0
+   ],
+   [
+    1328.0,
+    2400.0
+   ]
+  ],
+  "5144575": [
+   [
+    1586.0,
+    2400.0
+   ]
+  ],
+  "5458439": [
+   [
+    1947.0,
+    2400.0
+   ]
+  ],
+  "5458443": [
+   [
+    2039.0,
+    2400.0
+   ]
+  ]
+ }
+}
