@@ -2,7 +2,7 @@
  "league": "womens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-12-10 05:12",
+ "fetched": "2026-12-13 05:42",
  "games": [
   {
    "event_id": "401917685",
@@ -354,20 +354,44 @@
     "name_checks": 17,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401917751",
    "date": "2026-12-12",
-   "tip_utc": "2026-12-12T23:00Z",
    "opponent": "Colorado Buffaloes",
    "opponent_short": "Colorado",
-   "opponent_id": "38",
    "site": "A",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 73,
+   "opp_score": 79,
+   "result": "L",
+   "check": {
+    "box_assists": 11,
+    "pbp_assists": 11,
+    "matches_box": true,
+    "box_fgm": 27,
+    "pbp_made_fg": 27,
+    "pbp_unassisted": 16,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     600,
+     600,
+     600,
+     600
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.5,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 11,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401917760",
    "date": "2026-12-18",
@@ -387,6 +411,17 @@
    "opponent_short": "Idaho St",
    "opponent_id": "304",
    "site": "N",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401917776",
+   "date": "2026-12-31",
+   "tip_utc": "2026-12-31T21:00Z",
+   "opponent": "Pepperdine Waves",
+   "opponent_short": "Pepperdine",
+   "opponent_id": "2492",
+   "site": "A",
    "conference_game": false,
    "season_type": 2
   }

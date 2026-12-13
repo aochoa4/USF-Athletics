@@ -1,0 +1,618 @@
+{
+ "event_id": "401917751",
+ "date": "2026-12-12",
+ "tip_utc": "2026-12-12T23:00Z",
+ "opponent": "Colorado Buffaloes",
+ "opponent_short": "Colorado",
+ "opponent_id": "38",
+ "site": "A",
+ "conference_game": false,
+ "season_type": 2,
+ "usf_score": 73,
+ "opp_score": 79,
+ "result": "L",
+ "check": {
+  "box_assists": 11,
+  "pbp_assists": 11,
+  "matches_box": true,
+  "box_fgm": 27,
+  "pbp_made_fg": 27,
+  "pbp_unassisted": 16,
+  "unassisted_matched_by_name": 0,
+  "unassisted_without_scorer": 0,
+  "court_periods": [
+   600,
+   600,
+   600,
+   600
+  ],
+  "court_sub_anomalies": 0,
+  "court_not_five_seconds": 0,
+  "court_minutes_max_dev": 0.5,
+  "court_players_off_over_1min": 0,
+  "assist_text_without_ids": 0,
+  "name_checks": 11,
+  "name_mismatches": []
+ },
+ "roster": {
+  "5314917": {
+   "name": "Natasa Tausova",
+   "short": "N. Taušova",
+   "jersey": "12",
+   "position": "F",
+   "starter": true,
+   "minutes": "32",
+   "points": "10",
+   "assists": "1",
+   "dnp": false
+  },
+  "5107990": {
+   "name": "Lucia Yenes",
+   "short": "L. Yenes",
+   "jersey": "24",
+   "position": "F",
+   "starter": true,
+   "minutes": "33",
+   "points": "23",
+   "assists": "2",
+   "dnp": false
+  },
+  "5462165": {
+   "name": "Maria Burliga",
+   "short": "M. Burliga",
+   "jersey": "33",
+   "position": "G",
+   "starter": true,
+   "minutes": "18",
+   "points": "4",
+   "assists": "0",
+   "dnp": false
+  },
+  "5314915": {
+   "name": "Aina Cargol",
+   "short": "A. Cargol",
+   "jersey": "9",
+   "position": "G",
+   "starter": true,
+   "minutes": "38",
+   "points": "14",
+   "assists": "6",
+   "dnp": false
+  },
+  "5241784": {
+   "name": "Candy Edokpaigbe",
+   "short": "C. Edokpaigbe",
+   "jersey": "23",
+   "position": "G",
+   "starter": true,
+   "minutes": "36",
+   "points": "15",
+   "assists": "0",
+   "dnp": false
+  },
+  "5314913": {
+   "name": "Noelia Mourino",
+   "short": "N. Mouriño",
+   "jersey": "3",
+   "position": "F",
+   "starter": false,
+   "minutes": "7",
+   "points": "0",
+   "assists": "1",
+   "dnp": false
+  },
+  "5462163": {
+   "name": "Savi Mi",
+   "short": "S. Mi",
+   "jersey": "10",
+   "position": "G",
+   "starter": false,
+   "minutes": "10",
+   "points": "3",
+   "assists": "0",
+   "dnp": false
+  },
+  "5312407": {
+   "name": "Jayda Queeley",
+   "short": "J. Queeley",
+   "jersey": "5",
+   "position": "G",
+   "starter": false,
+   "minutes": "4",
+   "points": "0",
+   "assists": "0",
+   "dnp": false
+  },
+  "5178181": {
+   "name": "Keiryn McGuff",
+   "short": "K. McGuff",
+   "jersey": "14",
+   "position": "G",
+   "starter": false,
+   "minutes": "6",
+   "points": "0",
+   "assists": "0",
+   "dnp": false
+  },
+  "5174314": {
+   "name": "Paula Tirado",
+   "short": "P. Tirado",
+   "jersey": "22",
+   "position": "G",
+   "starter": false,
+   "minutes": "16",
+   "points": "4",
+   "assists": "1",
+   "dnp": false
+  },
+  "5462162": {
+   "name": "Emilie Beggs",
+   "short": "E. Beggs",
+   "jersey": "8",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5462161": {
+   "name": "Belize Ibanez Menguc",
+   "short": "B. Ibañez Mengüç",
+   "jersey": "6",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5462159": {
+   "name": "Ines Babaya",
+   "short": "I. Babaya",
+   "jersey": "0",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  }
+ },
+ "assists": [
+  {
+   "seq": 122911358,
+   "period": 1,
+   "clock": "8:21",
+   "passer": "5314915",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes layup (Aina Cargol assists)"
+  },
+  {
+   "seq": 122911471,
+   "period": 1,
+   "clock": "7:20",
+   "passer": "5314915",
+   "scorer": "5107990",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Lucia Yenes makes 26-foot three point jumper (Aina Cargol assists)"
+  },
+  {
+   "seq": 122911620,
+   "period": 1,
+   "clock": "6:44",
+   "passer": "5314915",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes layup (Aina Cargol assists)"
+  },
+  {
+   "seq": 122911692,
+   "period": 1,
+   "clock": "6:15",
+   "passer": "5174314",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup (Paula Tirado assists)"
+  },
+  {
+   "seq": 122912027,
+   "period": 1,
+   "clock": "4:42",
+   "passer": "5314913",
+   "scorer": "5174314",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Paula Tirado makes layup (Noelia Mourino assists)"
+  },
+  {
+   "seq": 122915475,
+   "period": 2,
+   "clock": "3:37",
+   "passer": "5107990",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup (Lucia Yenes assists)"
+  },
+  {
+   "seq": 122915764,
+   "period": 2,
+   "clock": "2:58",
+   "passer": "5314915",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup (Aina Cargol assists)"
+  },
+  {
+   "seq": 122920134,
+   "period": 3,
+   "clock": "3:16",
+   "passer": "5314915",
+   "scorer": "5462165",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Maria Burliga makes layup (Aina Cargol assists)"
+  },
+  {
+   "seq": 122922249,
+   "period": 4,
+   "clock": "7:44",
+   "passer": "5107990",
+   "scorer": "5314917",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Natasa Tausova makes 24-foot three point jumper (Lucia Yenes assists)"
+  },
+  {
+   "seq": 122922648,
+   "period": 4,
+   "clock": "6:04",
+   "passer": "5314917",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup (Natasa Tausova assists)"
+  },
+  {
+   "seq": 122923242,
+   "period": 4,
+   "clock": "2:37",
+   "passer": "5314915",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Lucia Yenes makes 7-foot pullup jump shot (Aina Cargol assists)"
+  }
+ ],
+ "unassisted": [
+  {
+   "seq": 122911400,
+   "period": 1,
+   "clock": "7:54",
+   "scorer": "5314915",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Aina Cargol makes layup"
+  },
+  {
+   "seq": 122911810,
+   "period": 1,
+   "clock": "5:34",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes layup"
+  },
+  {
+   "seq": 122912704,
+   "period": 1,
+   "clock": "3:27",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes driving layup"
+  },
+  {
+   "seq": 122913174,
+   "period": 1,
+   "clock": "0:45",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes driving layup"
+  },
+  {
+   "seq": 122913312,
+   "period": 1,
+   "clock": "0:00",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes driving layup"
+  },
+  {
+   "seq": 122913878,
+   "period": 2,
+   "clock": "9:39",
+   "scorer": "5462163",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Savi Mi makes layup"
+  },
+  {
+   "seq": 122914028,
+   "period": 2,
+   "clock": "9:16",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Lucia Yenes makes 8-foot turnaround jump shot"
+  },
+  {
+   "seq": 122914597,
+   "period": 2,
+   "clock": "6:55",
+   "scorer": "5314915",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Aina Cargol makes driving layup"
+  },
+  {
+   "seq": 122915826,
+   "period": 2,
+   "clock": "2:17",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes layup"
+  },
+  {
+   "seq": 122917794,
+   "period": 3,
+   "clock": "8:40",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes driving layup"
+  },
+  {
+   "seq": 122918426,
+   "period": 3,
+   "clock": "7:17",
+   "scorer": "5314915",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Aina Cargol makes driving layup"
+  },
+  {
+   "seq": 122919337,
+   "period": 3,
+   "clock": "6:08",
+   "scorer": "5314915",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Aina Cargol makes 16-foot pullup jump shot"
+  },
+  {
+   "seq": 122922222,
+   "period": 4,
+   "clock": "8:10",
+   "scorer": "5314917",
+   "points": 2,
+   "shot": "JumpShot",
+   "text": "Natasa Tausova makes 4-foot floating jump shot"
+  },
+  {
+   "seq": 122922286,
+   "period": 4,
+   "clock": "7:23",
+   "scorer": "5314915",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Aina Cargol makes driving layup"
+  },
+  {
+   "seq": 122923089,
+   "period": 4,
+   "clock": "3:55",
+   "scorer": "5241784",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Candy Edokpaigbe makes layup"
+  },
+  {
+   "seq": 122923759,
+   "period": 4,
+   "clock": "0:33",
+   "scorer": "5107990",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Lucia Yenes makes driving layup"
+  }
+ ],
+ "court": {
+  "5107990": [
+   [
+    0.0,
+    286.0
+   ],
+   [
+    421.0,
+    680.0
+   ],
+   [
+    825.0,
+    1556.0
+   ],
+   [
+    1672.0,
+    1983.0
+   ],
+   [
+    2015.0,
+    2400.0
+   ]
+  ],
+  "5314915": [
+   [
+    0.0,
+    491.0
+   ],
+   [
+    600.0,
+    2400.0
+   ]
+  ],
+  "5462165": [
+   [
+    0.0,
+    179.0
+   ],
+   [
+    680.0,
+    920.0
+   ],
+   [
+    1200.0,
+    1392.0
+   ],
+   [
+    1539.0,
+    1672.0
+   ],
+   [
+    1869.0,
+    2015.0
+   ],
+   [
+    2101.0,
+    2186.0
+   ],
+   [
+    2253.0,
+    2340.0
+   ],
+   [
+    2393.0,
+    2400.0
+   ]
+  ],
+  "5241784": [
+   [
+    0.0,
+    421.0
+   ],
+   [
+    491.0,
+    1539.0
+   ],
+   [
+    1672.0,
+    2393.0
+   ]
+  ],
+  "5314917": [
+   [
+    0.0,
+    286.0
+   ],
+   [
+    421.0,
+    825.0
+   ],
+   [
+    920.0,
+    1158.0
+   ],
+   [
+    1200.0,
+    1251.0
+   ],
+   [
+    1392.0,
+    2101.0
+   ],
+   [
+    2186.0,
+    2400.0
+   ]
+  ],
+  "5174314": [
+   [
+    179.0,
+    600.0
+   ],
+   [
+    920.0,
+    983.0
+   ],
+   [
+    1251.0,
+    1506.0
+   ],
+   [
+    1629.0,
+    1869.0
+   ]
+  ],
+  "5314913": [
+   [
+    286.0,
+    421.0
+   ],
+   [
+    680.0,
+    825.0
+   ],
+   [
+    1556.0,
+    1672.0
+   ]
+  ],
+  "5312407": [
+   [
+    286.0,
+    421.0
+   ],
+   [
+    825.0,
+    920.0
+   ]
+  ],
+  "5462163": [
+   [
+    421.0,
+    680.0
+   ],
+   [
+    983.0,
+    1200.0
+   ],
+   [
+    1506.0,
+    1629.0
+   ]
+  ],
+  "5178181": [
+   [
+    1158.0,
+    1200.0
+   ],
+   [
+    1983.0,
+    2253.0
+   ],
+   [
+    2340.0,
+    2400.0
+   ]
+  ]
+ }
+}
