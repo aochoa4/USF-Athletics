@@ -2,7 +2,7 @@
  "league": "mens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-12-13 05:42",
+ "fetched": "2026-12-17 19:13",
  "games": [
   {
    "event_id": "401921060",
@@ -399,20 +399,42 @@
     "name_checks": 12,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401921069",
    "date": "2026-12-16",
-   "tip_utc": "2026-12-17T01:30Z",
    "opponent": "Texas State Bobcats",
    "opponent_short": "Texas St",
-   "opponent_id": "326",
    "site": "A",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 64,
+   "opp_score": 52,
+   "result": "W",
+   "check": {
+    "box_assists": 6,
+    "pbp_assists": 6,
+    "matches_box": true,
+    "box_fgm": 19,
+    "pbp_made_fg": 19,
+    "pbp_unassisted": 13,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     1200,
+     1200
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.47,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 6,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401911215",
    "date": "2026-12-19",
@@ -432,6 +454,17 @@
    "opponent_short": "Tulsa",
    "opponent_id": "202",
    "site": "N",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401921070",
+   "date": "2026-12-29",
+   "tip_utc": "2026-12-30T03:00Z",
+   "opponent": "Yale Bulldogs",
+   "opponent_short": "Yale",
+   "opponent_id": "43",
+   "site": "H",
    "conference_game": false,
    "season_type": 2
   }

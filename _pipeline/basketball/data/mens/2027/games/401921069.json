@@ -1,0 +1,506 @@
+{
+ "event_id": "401921069",
+ "date": "2026-12-16",
+ "tip_utc": "2026-12-17T01:30Z",
+ "opponent": "Texas State Bobcats",
+ "opponent_short": "Texas St",
+ "opponent_id": "326",
+ "site": "A",
+ "conference_game": false,
+ "season_type": 2,
+ "usf_score": 64,
+ "opp_score": 52,
+ "result": "W",
+ "check": {
+  "box_assists": 6,
+  "pbp_assists": 6,
+  "matches_box": true,
+  "box_fgm": 19,
+  "pbp_made_fg": 19,
+  "pbp_unassisted": 13,
+  "unassisted_matched_by_name": 0,
+  "unassisted_without_scorer": 0,
+  "court_periods": [
+   1200,
+   1200
+  ],
+  "court_sub_anomalies": 0,
+  "court_not_five_seconds": 0,
+  "court_minutes_max_dev": 0.47,
+  "court_players_off_over_1min": 0,
+  "assist_text_without_ids": 0,
+  "name_checks": 6,
+  "name_mismatches": []
+ },
+ "roster": {
+  "4875213": {
+   "name": "Ndewedo Newbury",
+   "short": "N. Newbury",
+   "jersey": "27",
+   "position": "F",
+   "starter": true,
+   "minutes": "39",
+   "points": "13",
+   "assists": "2",
+   "dnp": false
+  },
+  "5240587": {
+   "name": "Ismaila Diagne",
+   "short": "I. Diagne",
+   "jersey": "44",
+   "position": "C",
+   "starter": true,
+   "minutes": "30",
+   "points": "10",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458448": {
+   "name": "Andrew Hilman",
+   "short": "A. Hilman",
+   "jersey": "99",
+   "position": "G",
+   "starter": true,
+   "minutes": "37",
+   "points": "14",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458444": {
+   "name": "Dylan Bordon",
+   "short": "D. Bordon",
+   "jersey": "16",
+   "position": "G",
+   "starter": true,
+   "minutes": "38",
+   "points": "22",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458441": {
+   "name": "Yoav Vitlem",
+   "short": "Y. Vitlem",
+   "jersey": "7",
+   "position": "G",
+   "starter": true,
+   "minutes": "36",
+   "points": "5",
+   "assists": "3",
+   "dnp": false
+  },
+  "5458447": {
+   "name": "Ziga Daneu",
+   "short": "Z. Daneu",
+   "jersey": "41",
+   "position": "F",
+   "starter": false,
+   "minutes": "1",
+   "points": "0",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458445": {
+   "name": "Jaroslavs Pihtovs",
+   "short": "J. Pihtovs",
+   "jersey": "21",
+   "position": "F",
+   "starter": false,
+   "minutes": "5",
+   "points": "0",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458446": {
+   "name": "Jaylen Hunter-Coleman",
+   "short": "J. Hunter-Coleman",
+   "jersey": "23",
+   "position": "G",
+   "starter": false,
+   "minutes": "11",
+   "points": "0",
+   "assists": "1",
+   "dnp": false
+  },
+  "5107971": {
+   "name": "Aidan Braccia",
+   "short": "A. Braccia",
+   "jersey": "2",
+   "position": "G",
+   "starter": false,
+   "minutes": "3",
+   "points": "0",
+   "assists": "0",
+   "dnp": false
+  },
+  "5458443": {
+   "name": "Dashel Wiley",
+   "short": "D. Wiley",
+   "jersey": "13",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5458442": {
+   "name": "Gustav Knudsen",
+   "short": "G. Knudsen",
+   "jersey": "8",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5177054": {
+   "name": "Ben Oosterbaan",
+   "short": "B. Oosterbaan",
+   "jersey": "12",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5144575": {
+   "name": "Adam Tyson",
+   "short": "A. Tyson",
+   "jersey": "0",
+   "position": "F",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5458440": {
+   "name": "Mason Magee",
+   "short": "M. Magee",
+   "jersey": "3",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5458439": {
+   "name": "Wisdom Fode",
+   "short": "W. Fode",
+   "jersey": "1",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  },
+  "5311501": {
+   "name": "Abdul Bashir",
+   "short": "A. Bashir",
+   "jersey": "5",
+   "position": "G",
+   "starter": false,
+   "minutes": null,
+   "points": null,
+   "assists": null,
+   "dnp": true
+  }
+ },
+ "assists": [
+  {
+   "seq": 123105390,
+   "period": 1,
+   "clock": "16:54",
+   "passer": "5458441",
+   "scorer": "4875213",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Ndewedo Newbury makes 24-foot three point jumper (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 123105694,
+   "period": 1,
+   "clock": "15:57",
+   "passer": "4875213",
+   "scorer": "5240587",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ismaila Diagne makes layup (Ndewedo Newbury assists)"
+  },
+  {
+   "seq": 123108830,
+   "period": 1,
+   "clock": "10:00",
+   "passer": "5458446",
+   "scorer": "5458441",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Yoav Vitlem makes 25-foot three point jumper (Jaylen Hunter-Coleman assists)"
+  },
+  {
+   "seq": 123109033,
+   "period": 1,
+   "clock": "9:15",
+   "passer": "4875213",
+   "scorer": "5458444",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Dylan Bordon makes 25-foot three point step back jumpshot (Ndewedo Newbury assists)"
+  },
+  {
+   "seq": 123110242,
+   "period": 1,
+   "clock": "5:29",
+   "passer": "5458441",
+   "scorer": "4875213",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Ndewedo Newbury makes 24-foot three point jumper (Yoav Vitlem assists)"
+  },
+  {
+   "seq": 123117959,
+   "period": 2,
+   "clock": "9:39",
+   "passer": "5458441",
+   "scorer": "5458448",
+   "points": 3,
+   "shot": "JumpShot",
+   "text": "Andrew Hilman makes 23-foot three point jumper (Yoav Vitlem assists)"
+  }
+ ],
+ "unassisted": [
+  {
+   "seq": 123106955,
+   "period": 1,
+   "clock": "13:50",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes layup"
+  },
+  {
+   "seq": 123107649,
+   "period": 1,
+   "clock": "11:34",
+   "scorer": "4875213",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Ndewedo Newbury makes layup"
+  },
+  {
+   "seq": 123109388,
+   "period": 1,
+   "clock": "7:30",
+   "scorer": "5458444",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Dylan Bordon makes driving layup"
+  },
+  {
+   "seq": 123111647,
+   "period": 1,
+   "clock": "2:17",
+   "scorer": "4875213",
+   "points": 2,
+   "shot": "TipShot",
+   "text": "Ndewedo Newbury makes 0-foot tip in layup"
+  },
+  {
+   "seq": 123111774,
+   "period": 1,
+   "clock": "1:38",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes layup"
+  },
+  {
+   "seq": 123115117,
+   "period": 2,
+   "clock": "18:27",
+   "scorer": "5458444",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Dylan Bordon makes driving layup"
+  },
+  {
+   "seq": 123117026,
+   "period": 2,
+   "clock": "13:31",
+   "scorer": "5458444",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Dylan Bordon makes driving layup"
+  },
+  {
+   "seq": 123117076,
+   "period": 2,
+   "clock": "12:56",
+   "scorer": "5458444",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Dylan Bordon makes driving layup"
+  },
+  {
+   "seq": 123117912,
+   "period": 2,
+   "clock": "10:19",
+   "scorer": "5458444",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Dylan Bordon makes driving layup"
+  },
+  {
+   "seq": 123118487,
+   "period": 2,
+   "clock": "7:19",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes driving layup"
+  },
+  {
+   "seq": 123118653,
+   "period": 2,
+   "clock": "5:55",
+   "scorer": "5458448",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Andrew Hilman makes layup"
+  },
+  {
+   "seq": 123119013,
+   "period": 2,
+   "clock": "3:57",
+   "scorer": "5458444",
+   "points": 2,
+   "shot": "LayUpShot",
+   "text": "Dylan Bordon makes driving layup"
+  },
+  {
+   "seq": 123119041,
+   "period": 2,
+   "clock": "3:17",
+   "scorer": "5240587",
+   "points": 2,
+   "shot": "TipShot",
+   "text": "Ismaila Diagne makes 0-foot tip in layup"
+  }
+ ],
+ "court": {
+  "5458444": [
+   [
+    0.0,
+    539.0
+   ],
+   [
+    631.0,
+    2400.0
+   ]
+  ],
+  "5458441": [
+   [
+    0.0,
+    438.0
+   ],
+   [
+    539.0,
+    1151.0
+   ],
+   [
+    1173.0,
+    1579.0
+   ],
+   [
+    1709.0,
+    2400.0
+   ]
+  ],
+  "5240587": [
+   [
+    0.0,
+    438.0
+   ],
+   [
+    631.0,
+    850.0
+   ],
+   [
+    1151.0,
+    1579.0
+   ],
+   [
+    1679.0,
+    2351.0
+   ],
+   [
+    2352.0,
+    2400.0
+   ]
+  ],
+  "5458448": [
+   [
+    0.0,
+    631.0
+   ],
+   [
+    797.0,
+    2400.0
+   ]
+  ],
+  "4875213": [
+   [
+    0.0,
+    797.0
+   ],
+   [
+    850.0,
+    2400.0
+   ]
+  ],
+  "5458445": [
+   [
+    438.0,
+    631.0
+   ],
+   [
+    1579.0,
+    1679.0
+   ]
+  ],
+  "5458446": [
+   [
+    438.0,
+    631.0
+   ],
+   [
+    849.0,
+    1173.0
+   ],
+   [
+    1579.0,
+    1709.0
+   ]
+  ],
+  "5107971": [
+   [
+    631.0,
+    797.0
+   ],
+   [
+    2351.0,
+    2352.0
+   ]
+  ],
+  "5458447": [
+   [
+    797.0,
+    849.0
+   ]
+  ]
+ }
+}
