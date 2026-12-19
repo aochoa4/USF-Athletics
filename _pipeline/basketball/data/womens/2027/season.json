@@ -2,7 +2,7 @@
  "league": "womens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-12-13 05:42",
+ "fetched": "2026-12-19 18:41",
  "games": [
   {
    "event_id": "401917685",
@@ -389,20 +389,44 @@
     "name_checks": 11,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401917760",
    "date": "2026-12-18",
-   "tip_utc": "2026-12-19T05:30Z",
    "opponent": "Ball State Cardinals",
    "opponent_short": "Ball State",
-   "opponent_id": "2050",
    "site": "N",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 76,
+   "opp_score": 84,
+   "result": "L",
+   "check": {
+    "box_assists": 13,
+    "pbp_assists": 13,
+    "matches_box": true,
+    "box_fgm": 29,
+    "pbp_made_fg": 29,
+    "pbp_unassisted": 16,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     600,
+     600,
+     600,
+     600
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.52,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 13,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401917763",
    "date": "2026-12-19",
@@ -421,6 +445,17 @@
    "opponent": "Pepperdine Waves",
    "opponent_short": "Pepperdine",
    "opponent_id": "2492",
+   "site": "A",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401917778",
+   "date": "2027-01-02",
+   "tip_utc": "2027-01-02T22:00Z",
+   "opponent": "San Diego Toreros",
+   "opponent_short": "San Diego",
+   "opponent_id": "301",
    "site": "A",
    "conference_game": false,
    "season_type": 2
