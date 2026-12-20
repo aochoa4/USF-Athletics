@@ -2,7 +2,7 @@
  "league": "mens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-12-17 19:13",
+ "fetched": "2026-12-20 18:44",
  "games": [
   {
    "event_id": "401921060",
@@ -432,20 +432,43 @@
     "name_checks": 6,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401911215",
    "date": "2026-12-19",
-   "tip_utc": "2026-12-19T23:00Z",
    "opponent": "George Washington Revolutionaries",
    "opponent_short": "G Washington",
-   "opponent_id": "45",
    "site": "N",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 75,
+   "opp_score": 79,
+   "result": "L",
+   "check": {
+    "box_assists": 10,
+    "pbp_assists": 10,
+    "matches_box": true,
+    "box_fgm": 22,
+    "pbp_made_fg": 22,
+    "pbp_unassisted": 12,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     1200,
+     1200,
+     300
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.28,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 10,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401917677",
    "date": "2026-12-21",
@@ -464,6 +487,17 @@
    "opponent": "Yale Bulldogs",
    "opponent_short": "Yale",
    "opponent_id": "43",
+   "site": "H",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401917599",
+   "date": "2027-01-02",
+   "tip_utc": "2027-01-03T00:00Z",
+   "opponent": "Denver Pioneers",
+   "opponent_short": "Denver",
+   "opponent_id": "2172",
    "site": "H",
    "conference_game": false,
    "season_type": 2
