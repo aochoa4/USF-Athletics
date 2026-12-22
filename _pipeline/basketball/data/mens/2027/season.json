@@ -2,7 +2,7 @@
  "league": "mens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-12-20 18:44",
+ "fetched": "2026-12-22 20:29",
  "games": [
   {
    "event_id": "401921060",
@@ -466,20 +466,42 @@
     "name_checks": 10,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401917677",
    "date": "2026-12-21",
-   "tip_utc": "2026-12-21T21:00Z",
    "opponent": "Tulsa Golden Hurricane",
    "opponent_short": "Tulsa",
-   "opponent_id": "202",
    "site": "N",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 48,
+   "opp_score": 77,
+   "result": "L",
+   "check": {
+    "box_assists": 11,
+    "pbp_assists": 10,
+    "matches_box": false,
+    "box_fgm": 17,
+    "pbp_made_fg": 17,
+    "pbp_unassisted": 7,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     1200,
+     1200
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.63,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 10,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401921070",
    "date": "2026-12-29",
@@ -499,6 +521,17 @@
    "opponent_short": "Denver",
    "opponent_id": "2172",
    "site": "H",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401917602",
+   "date": "2027-01-07",
+   "tip_utc": "2027-01-08T04:00Z",
+   "opponent": "Santa Clara Broncos",
+   "opponent_short": "Santa Clara",
+   "opponent_id": "2541",
+   "site": "A",
    "conference_game": false,
    "season_type": 2
   }
