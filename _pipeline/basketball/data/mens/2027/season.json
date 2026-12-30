@@ -2,7 +2,7 @@
  "league": "mens",
  "season": 2027,
  "team_id": "2539",
- "fetched": "2026-12-22 20:29",
+ "fetched": "2026-12-30 23:35",
  "games": [
   {
    "event_id": "401921060",
@@ -499,20 +499,42 @@
     "name_checks": 10,
     "name_mismatches": []
    }
-  }
- ],
- "upcoming": [
+  },
   {
    "event_id": "401921070",
    "date": "2026-12-29",
-   "tip_utc": "2026-12-30T03:00Z",
    "opponent": "Yale Bulldogs",
    "opponent_short": "Yale",
-   "opponent_id": "43",
    "site": "H",
    "conference_game": false,
-   "season_type": 2
-  },
+   "season_type": 2,
+   "usf_score": 77,
+   "opp_score": 61,
+   "result": "W",
+   "check": {
+    "box_assists": 15,
+    "pbp_assists": 14,
+    "matches_box": false,
+    "box_fgm": 28,
+    "pbp_made_fg": 28,
+    "pbp_unassisted": 14,
+    "unassisted_matched_by_name": 0,
+    "unassisted_without_scorer": 0,
+    "court_periods": [
+     1200,
+     1200
+    ],
+    "court_sub_anomalies": 0,
+    "court_not_five_seconds": 0,
+    "court_minutes_max_dev": 0.85,
+    "court_players_off_over_1min": 0,
+    "assist_text_without_ids": 0,
+    "name_checks": 14,
+    "name_mismatches": []
+   }
+  }
+ ],
+ "upcoming": [
   {
    "event_id": "401917599",
    "date": "2027-01-02",
@@ -531,6 +553,17 @@
    "opponent": "Santa Clara Broncos",
    "opponent_short": "Santa Clara",
    "opponent_id": "2541",
+   "site": "A",
+   "conference_game": false,
+   "season_type": 2
+  },
+  {
+   "event_id": "401917608",
+   "date": "2027-01-13",
+   "tip_utc": "2027-01-14T03:00Z",
+   "opponent": "Seattle U Redhawks",
+   "opponent_short": "Seattle U",
+   "opponent_id": "2547",
    "site": "A",
    "conference_game": false,
    "season_type": 2
